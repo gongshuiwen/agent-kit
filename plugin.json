@@ -1,0 +1,6 @@
+{
+  "name": "agent-kit",
+  "displayName": "Agent Kit",
+  "description": "Cross-project agent communication, engineering, command execution, temporary artifact, security rules, and baseline maintenance skills.",
+  "version": "1.0.0"
+}

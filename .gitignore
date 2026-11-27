@@ -1,0 +1,9 @@
+# Agent temporary artifacts
+/.agent-tmp/
+
+# Local environment and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

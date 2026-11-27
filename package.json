@@ -1,0 +1,24 @@
+{
+  "name": "agent-kit",
+  "version": "1.0.0",
+  "description": "Cross-project Agent rules, skills, and install/uninstall CLI for .agents, ~/.agents, and Antigravity plugins",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agent-kit": "./scripts/cli.mjs"
+  },
+  "files": [
+    "plugin.json",
+    "rules/",
+    "skills/",
+    "scripts/"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}
